@@ -1,4 +1,4 @@
-## Hi there 👋
+## Merhabalar👋
 
 <!--
 **halletcez/halletcez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<h1>Naber</h1>
+<h1>Kendini geliştirmeye çalışan biri.</h1>
