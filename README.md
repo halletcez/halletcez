@@ -16,3 +16,18 @@ Here are some ideas to get you started:
 -->
 
 <h1>Kendini geliştirmeye çalışan biri.</h1>
+
+## 💻 Yetenekler & Teknolojiler
+
+Geliştirme yolculuğumda kullanmaktan keyif aldığım ve kendimi geliştirmeye devam ettiğim teknolojiler:
+
+### 🚀 Öğrendiklerim ve Kullandıklarım
+<!-- Buraya bildiğin dillerin rozetlerini ekleyebilirsin. Örnek olarak birkaç tane ekledim. -->
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### 🌱 Şu An Öğrendiklerim
+<!-- Buraya şu an aktif olarak öğrendiğin dilleri ekleyebilirsin. -->
+![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
