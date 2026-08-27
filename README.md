@@ -29,3 +29,4 @@ Geliştirme yolculuğumda kullanmaktan keyif aldığım ve kendimi geliştirmeye
 ### 🌱 Şu An Öğrendiklerim
 <!-- Buraya şu an aktif olarak öğrendiğin dilleri ekleyebilirsin. -->
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![React.JS](https://img.shields.io/badge/React.JS-%23323330.svg?style=for-the-badge&logo=react&logoColor=%2361DBFB)
